@@ -49,6 +49,6 @@ The free skill gives your agent the method. The Full Edition gives it tools:
 - **Templates** for `BUSINESS.md`, the backlog, decision memos and weekly reviews
 - **Claude Code commands**: `/money-audit`, `/money-week`, `/money-decide`
 
-Get it on Agensi: [Jordan Belfort Full Edition](AGENSI_LINK)
+Get it on Agensi: [Jordan Belfort Full Edition](https://www.agensi.io/r/KAYA?to=/skills/jordan-belfort-cfo-data-scientist-for-founders&utm_source=github)
 
 Made by [Kaya Tan](https://kayatan.dev). MIT licence. Not affiliated with or endorsed by Jordan Belfort. Not financial, legal or tax advice.
